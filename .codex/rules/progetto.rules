@@ -1,0 +1,28 @@
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "prompt",
+    justification = "Il push richiede conferma",
+)
+prefix_rule(
+    pattern = ["wrangler", "deploy"],
+    decision = "prompt",
+    justification = "Il deploy richiede conferma",
+)
+prefix_rule(
+    pattern = ["npx", "wrangler", "deploy"],
+    decision = "prompt",
+    justification = "Il deploy richiede conferma",
+)
+prefix_rule(pattern = ["wrangler", "pages", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["wrangler", "versions", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["npx", "wrangler", "pages", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["npx", "wrangler", "versions", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["pnpm", "exec", "wrangler", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["pnpm", "exec", "wrangler", "pages", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["pnpm", "exec", "wrangler", "versions", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["yarn", "wrangler", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["yarn", "wrangler", "pages", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["yarn", "wrangler", "versions", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["bunx", "wrangler", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["bunx", "wrangler", "pages", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
+prefix_rule(pattern = ["bunx", "wrangler", "versions", "deploy"], decision = "prompt", justification = "Verifica ambiente e autorizzazione")
